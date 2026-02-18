@@ -1,0 +1,201 @@
+<tr>
+                <td>AI101</td>
+                <td>Air India</td>
+                <td>New Delhi (DEL)</td>
+                <td>Mumbai (BOM)</td>
+                <td>12:30 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>6E202</td>
+                <td>IndiGo</td>
+                <td>Bengaluru (BLR)</td>
+                <td>Kolkata (CCU)</td>
+                <td>2:00 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>SG711</td>
+                <td>SpiceJet</td>
+                <td>Hyderabad (HYD)</td>
+                <td>Chennai (MAA)</td>
+                <td>11:00 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>UK709</td>
+                <td>Air Vistara</td>
+                <td>New Delhi (DEL)</td>
+                <td>Goa (GOI)</td>
+                <td>11:00 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>SR701</td>
+                <td>Air India</td>
+                <td>Surat(ST)</td>
+                <td>Mumbai(BOM)</td>
+                <td>11:00 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+             </tr> 
+            <tr>
+                <td>F123</td>
+                <td>SkyWings Airlines</td>
+                <td>New York (JFK)</td>
+                <td>London (LHR)</td>
+                <td>08:00 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>A456</td>
+                <td>Air Express</td>
+                <td>Los Angeles (LAX)</td>
+                <td>Tokyo (HND)</td>
+                <td>12:30 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>B789</td>
+                <td>Blue Horizon</td>
+                <td>Sydney (SYD)</td>
+                <td>Dubai (DXB)</td>
+                <td>10:45 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>M234</td>
+                <td>Mega Airways</td>
+                <td>Paris (CDG)</td>
+                <td>Beijing (PEK)</td>
+                <td>03:15 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>S567</td>
+                <td>StarJet</td>
+                <td>Chicago (ORD)</td>
+                <td>Rio de Janeiro (GIG)</td>
+                <td>06:20 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>E890</td>
+                <td>Eagle Airlines</td>
+                <td>Toronto (YYZ)</td>
+                <td>Mumbai (BOM)</td>
+                <td>09:40 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>D123</td>
+                <td>Delta Air</td>
+                <td>Atlanta (ATL)</td>
+                <td>Hong Kong (HKG)</td>
+                <td>02:00 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>R456</td>
+                <td>RedSky Airways</td>
+                <td>London (LGW)</td>
+                <td>Cape Town (CPT)</td>
+                <td>05:30 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>G789</td>
+                <td>Global Flyer</td>
+                <td>Dubai (DWC)</td>
+                <td>Sydney (SYD)</td>
+                <td>11:10 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>L234</td>
+                <td>LuxAir</td>
+                <td>Singapore (SIN)</td>
+                <td>New York (JFK)</td>
+                <td>08:45 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+
+            <tr>
+                <td>AI101</td>
+                <td>Air India</td>
+                <td>Mumbai (BOM)</td>
+                <td>Delhi (DEL)</td>
+                <td>06:30 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>6E202</td>
+                <td>IndiGo</td>
+                <td>Delhi (DEL)</td>
+                <td>Bangalore (BLR)</td>
+                <td>10:45 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>SG301</td>
+                <td>SpiceJet</td>
+                <td>Hyderabad (HYD)</td>
+                <td>Kolkata (CCU)</td>
+                <td>02:15 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>AI501</td>
+                <td>Air India</td>
+                <td>Chennai (MAA)</td>
+                <td>Mumbai (BOM)</td>
+                <td>04:30 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>UK701</td>
+                <td>Vistara</td>
+                <td>Bangalore (BLR)</td>
+                <td>Delhi (DEL)</td>
+                <td>07:00 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>SG402</td>
+                <td>SpiceJet</td>
+                <td>Mumbai (BOM)</td>
+                <td>Chennai (MAA)</td>
+                <td>11:00 AM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>6E505</td>
+                <td>IndiGo</td>
+                <td>Chennai (MAA)</td>
+                <td>Hyderabad (HYD)</td>
+                <td>03:45 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>AI601</td>
+                <td>Air India</td>
+                <td>Delhi (DEL)</td>
+                <td>Kolkata (CCU)</td>
+                <td>05:30 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>UK802</td>
+                <td>Vistara</td>
+                <td>Bangalore (BLR)</td>
+                <td>Mumbai (BOM)</td>
+                <td>08:15 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>
+            <tr>
+                <td>SG903</td>
+                <td>SpiceJet</td>
+                <td>Hyderabad (HYD)</td>
+                <td>Delhi (DEL)</td>
+                <td>09:45 PM</td>
+                <td class="book-now"><a href="#">Book Now</a></td>
+            </tr>

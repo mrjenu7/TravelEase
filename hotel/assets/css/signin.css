@@ -1,0 +1,80 @@
+body {
+    font-family: "poppins", sans-serif;
+    background: transparent;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("../images/pexels-quang-nguyen-vinh-2161449.jpg");
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    text-transform: capitalize;
+}
+
+.form-container {
+    background:rgba(0, 0, 0,.75);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 20px 20px 0 rgba(0, 0, 0, 1);
+    width: 300px;
+    text-align: center;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+}
+
+input {
+    width: 285px;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    border: none;
+    border-bottom: 1px solid white;
+    outline: none;
+    background: transparent;
+    color:white;
+    font-size: 15px;
+    position: relative;
+}
+input:hover{
+    color: antiquewhite;
+}
+
+input[type="submit"] , .submit {
+    background-color: #4CAF50;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    width: 100%;
+    border: #333333;
+    border-radius: 10px;
+}
+
+input[type="submit"]:hover , .submit:hover {
+    background-color: #45a049;
+}
+
+p {
+    margin-top: 16px;
+    color: #ffffff;
+}
+
+a {
+    color: #00eaff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

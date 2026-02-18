@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+* {
+    box-sizing: border-box;
+    font-size: 18px;
+}
+
+body {
+    font-family: 'poppins',sans-serif;
+    background-image: url("./train2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+form {
+    width: 920px;
+    /* margin: 20px; */
+    padding: 20px;
+    background: #fff;
+    margin-top: 100px;
+    margin-left: 290px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 1rem 1em rgba(0, 0, 0, 0.3);
+}
+
+fieldset {
+    border: none;
+}
+
+.radio-group label {
+    padding-right: 90px;
+}
+
+.from-place,
+.to-place,
+.airline-name {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid #000;
+    outline: none;
+    border-radius: 5px;
+}
+
+.group-field label {
+    display: block;
+    padding: 10px 0;
+}
+
+fieldset div {
+    display: inline-block;
+    padding: 10px 0px;
+    float: left;
+}
+
+.group-field {
+    width: 420px;
+    height: auto;
+}
+
+.group-select-field {
+    width: 210px;
+    height: auto;
+}
+
+.group-select-field label {
+    display: block;
+    padding: 5px 0px;
+}
+
+.ticket-count {
+    width: 120px;
+}
+
+.search-btn {
+    float: right;
+    padding: 10px 22px;
+    border-radius: 6px;
+    outline: none;
+    font-weight: bold;
+    background: #ff7600;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.search-btn:hover {
+    background: #bd661a;
+}
+
+.place-swap-btn {
+    background: transparent;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.more-link {
+    color: #4071e8;
+    outline: none;
+}
+
+select {
+    border: 1px solid #dcdcdc;
+    background: white;
+    outline: none;
+}
+
+.bold-type {
+    font-weight: bold;
+}
+
+::placeholder {
+    color: #999999;
+}
+
+.label-hint {
+    color: #999999;
+}
+
+input[type="date"] {
+    background: #fff url("https://cdn1.iconfinder.com/data/icons/cc_mono_icon_set/blacks/16x16/calendar_2.png") 95% 50% no-repeat;
+    height: 36px;
+    border: 1px solid #dcdcdc;
+    outline: none;
+    width: 50%;
+}
+
+input[type="date"]::-webkit-inner-spin-button {
+    display: none;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 0;
+}
+
+.more-option {
+    border-bottom: 1px dotted #dcdcdc;
+    padding-bottom: 20px;
+}
+
+.error_message1 {
+    color: red;
+    font-size: 1rem;
+    margin-top: -90px;
+    margin-bottom: 600px;
+    margin-left: -2rem;
+    /* Add space below the text */
+    text-align: center;
+    border: 1px solid red;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #ffe6e6;
+    justify-content: space-between;
+    position: absolute;
+}
+
+.success_message1 {
+    color: green;
+    font-size: 16px;
+    margin-top: -90px;
+    margin-bottom: 600px;
+    margin-left: -2rem;
+    text-align: center;
+    border: 1px solid green;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #e6ffe6;
+    /* Light red background */
+    position: absolute;
+}
